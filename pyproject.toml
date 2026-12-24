@@ -1,40 +1,67 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "fastmongosql"
-version = "0.1.0"
-description = "MongoDB-style document API on top of SQLite and PostgreSQL (Supabase-ready)."
+version = "0.1.1"
+description = "MongoDB-style document API on top of SQLite and PostgreSQL. Write JSON documents, query with MongoDB operators, and get real SQL index speed."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "KozyPy" }]
-keywords = ["mongodb", "sql", "sqlite", "postgres", "supabase", "document-database", "nosql"]
+authors = [{ name = "KozyPy", email = "prathmeshcoder69@gmail.com" }]
+keywords = [
+    "mongodb",
+    "sql",
+    "sqlite",
+    "postgresql",
+    "postgres",
+    "supabase",
+    "document-database",
+    "nosql",
+    "json",
+    "database",
+    "orm",
+    "document-store",
+    "query-builder",
+    "sql-index",
+    "acid",
+    "transactions",
+    "python",
+    "fastmongosql",
+    "mongosql",
+]
 classifiers = [
-    "Development Status :: 3 - Alpha",
+    "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: Implementation :: CPython",
     "Topic :: Database",
+    "Topic :: Database :: Database Engines/Servers",
+    "Topic :: Database :: Front-Ends",
+    "Topic :: Software Development :: Libraries :: Python Modules",
     "Typing :: Typed",
 ]
 dependencies = []
 
 [project.optional-dependencies]
 postgres = ["psycopg[binary]>=3.1"]
-dev = ["pytest>=7.4", "psycopg[binary]>=3.1"]
+dev = ["pytest>=7.4", "psycopg[binary]>=3.1", "black", "ruff"]
 
 [project.urls]
 Homepage = "https://github.com/KozyPy/mongosql"
 Repository = "https://github.com/KozyPy/mongosql"
 Issues = "https://github.com/KozyPy/mongosql/issues"
 Changelog = "https://github.com/KozyPy/mongosql/blob/main/CHANGELOG.md"
+Documentation = "https://github.com/KozyPy/mongosql#readme"
 
 [tool.setuptools]
 package-dir = { "" = "src" }
