@@ -1,4 +1,4 @@
-# mongosql
+# fastmongosql
 
 MongoDB-style document API on top of SQL. Use SQLite by default, or PostgreSQL
 (including Supabase, Neon, Railway, Render, RDS, and other hosted Postgres
@@ -8,15 +8,15 @@ SQL, and indexes are real SQL indexes.
 ## Install
 
 ```bash
-pip install mongosql
+pip install fastmongosql
 # optional PostgreSQL / Supabase support
-pip install "mongosql[postgres]"
+pip install "fastmongosql[postgres]"
 ```
 
 ## Quick start
 
 ```python
-from mongosql import connect
+from fastmongosql import connect
 
 db = connect("app.db")          # SQLite file, zero setup
 users = db["users"]

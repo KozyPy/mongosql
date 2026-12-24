@@ -1,6 +1,6 @@
 from datetime import datetime, timezone
-import mongosql
-from mongosql import ObjectId
+import fastmongosql
+from fastmongosql import ObjectId
 
 
 def test_insert_find_update_delete(users):
@@ -53,7 +53,7 @@ def test_unique_index(users):
     users.create_index("email", unique=True)
     users.insert_one({"email": "a@b.com"})
     import pytest
-    with pytest.raises(mongosql.DuplicateKeyError):
+    with pytest.raises(fastmongosql.DuplicateKeyError):
         users.insert_one({"email": "a@b.com"})
 
 

@@ -1,4 +1,4 @@
-"""mongosql: MongoDB-style document API on top of SQL databases."""
+"""fastmongosql: MongoDB-style document API on top of SQL databases."""
 
 from __future__ import annotations
 

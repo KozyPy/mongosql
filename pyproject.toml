@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mongosql"
+name = "fastmongosql"
 version = "0.1.0"
 description = "MongoDB-style document API on top of SQLite and PostgreSQL (Supabase-ready)."
 readme = "README.md"
@@ -43,7 +43,7 @@ package-dir = { "" = "src" }
 where = ["src"]
 
 [tool.setuptools.package-data]
-mongosql = ["py.typed"]
+fastmongosql = ["py.typed"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -1,10 +1,10 @@
 import pytest
-import mongosql
+import fastmongosql
 
 
 @pytest.fixture
 def db():
-    db = mongosql.connect(":memory:")
+    db = fastmongosql.connect(":memory:")
     yield db
     db.close()
 
